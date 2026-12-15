@@ -53,7 +53,7 @@ const products = [
   {
     id: 5,
     title: "Matematika Kelas X",
-    author: "Dicky Susanto, Theja Kurniawan, Savitri K. Sihombing, Eunice Salim, Marianna Magdalena Radjawane, Ummy Salmah, and Ambarsari Kusuma Wardani",
+    author: "Dicky Susanto",
     category: "Pengembangan Diri",
     price: 92000,
     tag: "GROWTH NOTES",
